@@ -1,0 +1,6 @@
+{
+    "api_key": "AIzaSyFakeKey123456789abcdEFGHijklm",
+    "firebase_secret": "AIzaFake-FIREBASE-KEY-123456",
+    "jwt_secret": "super-secret-fake-jwt-key-1234567890",
+    "payment_key": "pk_live_fake_1234567890"
+}
